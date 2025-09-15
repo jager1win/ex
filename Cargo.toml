@@ -5,8 +5,9 @@ edition = "2024"
 
 
 [dependencies]
-ctrlc = "3.4"
+ctrlc = "3.5.0"
 nix = "0.30"
+regex = "1.11.2"
 
 # add all dependencies only here
 [dev-dependencies]
@@ -15,3 +16,7 @@ rand = "0.9"
 [[bin]]
 name = "parallel"
 path = "src/bin/parallel.rs"
+
+[[bin]]
+name = "check_css"
+path = "src/bin/check_css.rs"
